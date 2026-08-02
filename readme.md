@@ -321,10 +321,6 @@ Resume Authenticity :
 
 **Ayush Kumar**
 
-🎓 B.Tech CSE (3rd Year)
-
-💻 Machine Learning | Software Development | AI Enthusiast
-
 ---
 
 ## ⭐ If you found this project useful, consider giving it a Star!
