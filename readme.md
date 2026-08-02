@@ -304,16 +304,6 @@ Resume Authenticity :
 
 ---
 
-# 🎯 Resume Worthy Highlights
-
-- Built an **AI-powered Applicant Tracking System (ATS)** capable of parsing resumes and extracting technical skills.
-- Implemented **TF-IDF** and **Cosine Similarity** to match resumes with job descriptions.
-- Designed a candidate ranking engine generating recruiter-friendly scores.
-- Developed an anomaly detection module to identify keyword stuffing and fake resumes.
-- Built the project using **Python, spaCy, NLTK, Pandas, and Scikit-Learn**.
-
----
-
 # 🔮 Future Enhancements
 
 - 🌐 Flask / FastAPI Web Application
