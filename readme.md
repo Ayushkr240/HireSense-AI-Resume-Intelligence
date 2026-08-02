@@ -321,7 +321,7 @@ Resume Authenticity :
 
 **Ayush Kumar**
 
-🎓 B.Tech CSE (2nd Year)
+🎓 B.Tech CSE (3rd Year)
 
 💻 Machine Learning | Software Development | AI Enthusiast
 
